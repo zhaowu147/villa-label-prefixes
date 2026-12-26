@@ -1,0 +1,15 @@
+{
+  "revision": "c8f498097390750cf514c4029281f332ed863a15",
+  "files": {
+    "LICENSE": "87070eec603117b5365e2172999e81b08890aef91c1673383cf9779ee9c89976",
+    "vesuvius/docs/ink_detection.md": "c7f44bfdd4faaf83052a6edeb180df6717b25d6cd6fe2f38ba08c0961fe53d87",
+    "vesuvius/src/vesuvius/ink_detection/config.py": "4ccbf4dd0e16d1134b447c603689892ebc526c083fe299cb51ddeae8b24b8981",
+    "vesuvius/src/vesuvius/ink_detection/types.py": "7670b5e9d74ada591ec82e54e7cc67afe7728809595be2c3809d559396df2d9d",
+    "vesuvius/src/vesuvius/ink_detection/__init__.py": "30a5ee6f9937f218215f29e57d1bc71b1650dd12280e386fef3276a49f24adfc",
+    "vesuvius/src/vesuvius/ink_detection/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vesuvius/src/vesuvius/ink_detection/data/segment.py": "3cbfc2bdb47ac1904a34db7542fccd63c16e1fa9947046d72f18261884db7b0e",
+    "vesuvius/src/vesuvius/ink_detection/data/normalization.py": "e7bd670ca7074ef17f6222becdf9ccf8f8cc3a11962acd2eb276516ac93d5e2c",
+    "vesuvius/src/vesuvius/ink_detection/data/patch_cache.py": "ccba10e0b33308f6d680a6e39f69dfb4d05d41a5fe1e85da97c47fd807179245",
+    "vesuvius/src/vesuvius/ink_detection/data/patch_finding_default.py": "439b6b0c25c1d496475399651ac3f3cbb03e96d6a76fdb4f2556f5acc4d03896"
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "original": {
+    "ink/0009b/auto_grown_20250919055754487_inp_hr_2um": {
+      "default": {
+        "assets": [
+          "auto_grown_20250919055754487_inp_hr_2um_inklabels.zarr",
+          "auto_grown_20250919055754487_inp_hr_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 996,
+        "validation_candidates": 0,
+        "candidate_digest": "b3a55480a66297c1b46c4a2ef317c32930785f01cba9ca3e625a791c412b180b"
+      },
+      "warning": "ink/0009b/auto_grown_20250919055754487_inp_hr_2um: no validation mask selected, but found ['auto_grown_20250919055754487_inp_hr_validation_mask_v2.zarr']; label files must be named auto_grown_20250919055754487_inp_hr_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2_error": "ink/0009b/auto_grown_20250919055754487_inp_hr_2um does not contain matching .zarr labels for version v2"
+    },
+    "ink/1667/w013_20240304141531_2um": {
+      "control": "no v2, still rejected",
+      "default": "w013_20240304141531_2um_inklabels.zarr"
+    },
+    "ink/1667/w018_20240304144031_2um": {
+      "default": {
+        "assets": [
+          "w018_20240304144031_2um_inklabels.zarr",
+          "w018_20240304144031_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 5274,
+        "validation_candidates": 0,
+        "candidate_digest": "01f5171c0aa5df0ed8dfbcaee193dc5349acb75b418cf8df15bfa35cac411179"
+      },
+      "warning": "ink/1667/w018_20240304144031_2um: no validation mask selected, but found ['w018_20240304144031_validation_mask_v2.zarr']; label files must be named w018_20240304144031_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2_error": "ink/1667/w018_20240304144031_2um does not contain matching .zarr labels for version v2"
+    },
+    "ink/1667/w023_20240304161941_2um": {
+      "default": {
+        "assets": [
+          "w023_20240304161941_2um_inklabels.zarr",
+          "w023_20240304161941_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 908,
+        "validation_candidates": 0,
+        "candidate_digest": "4d52562f2a3c767e9a2a730aaf37ccfe482d322a73520ac0ff25ccb46c9b799b"
+      },
+      "warning": "ink/1667/w023_20240304161941_2um: no validation mask selected, but found ['w023_20240304161941_validation_mask_v2.zarr']; label files must be named w023_20240304161941_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2_error": "ink/1667/w023_20240304161941_2um does not contain matching .zarr labels for version v2"
+    },
+    "ink/1667/w028_20251208130119156_2um": {
+      "default": {
+        "assets": [
+          "w028_20251208130119156_2um_inklabels.zarr",
+          "w028_20251208130119156_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 190,
+        "validation_candidates": 0,
+        "candidate_digest": "e04b7ec3e17dbfeac78dd9e9a4f7a08ed0cbcbcbbf485e824c700d3d03b16a94"
+      },
+      "warning": "ink/1667/w028_20251208130119156_2um: no validation mask selected, but found ['w028_20251208130119156_validation_mask_v2.zarr']; label files must be named w028_20251208130119156_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2_error": "ink/1667/w028_20251208130119156_2um does not contain matching .zarr labels for version v2"
+    },
+    "ink/1667/w029_20251212185248662_2um": {
+      "default": {
+        "assets": [
+          "w029_20251212185248662_2um_inklabels.zarr",
+          "w029_20251212185248662_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 80,
+        "validation_candidates": 0,
+        "candidate_digest": "9251d6f9525e7851a3ee3a80ab61e66906835c7eb9cd374f028e1b9c6ad95224"
+      },
+      "warning": "ink/1667/w029_20251212185248662_2um: no validation mask selected, but found ['w029_20251212185248662_validation_mask_v2.zarr']; label files must be named w029_20251212185248662_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2_error": "ink/1667/w029_20251212185248662_2um does not contain matching .zarr labels for version v2"
+    },
+    "ink/1667/w031_2025122323_2um": {
+      "default": {
+        "assets": [
+          "w031_2025122323_2um_inklabels.zarr",
+          "w031_2025122323_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 989,
+        "validation_candidates": 0,
+        "candidate_digest": "49a8946a925512e51852e1b0a4933d6ebce98af6db939ef29b2e51371dfc0068"
+      },
+      "warning": "ink/1667/w031_2025122323_2um: no validation mask selected, but found ['w031_2025122323_validation_mask_v2.zarr']; label files must be named w031_2025122323_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2_error": "ink/1667/w031_2025122323_2um does not contain matching .zarr labels for version v2"
+    }
+  },
+  "patched": {
+    "ink/0009b/auto_grown_20250919055754487_inp_hr_2um": {
+      "default": {
+        "assets": [
+          "auto_grown_20250919055754487_inp_hr_2um_inklabels.zarr",
+          "auto_grown_20250919055754487_inp_hr_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 996,
+        "validation_candidates": 0,
+        "candidate_digest": "b3a55480a66297c1b46c4a2ef317c32930785f01cba9ca3e625a791c412b180b"
+      },
+      "warning": "ink/0009b/auto_grown_20250919055754487_inp_hr_2um: no validation mask selected, but found ['auto_grown_20250919055754487_inp_hr_validation_mask_v2.zarr']; label files must be named auto_grown_20250919055754487_inp_hr_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2": {
+        "assets": [
+          "auto_grown_20250919055754487_inp_hr_inklabels_v2.zarr",
+          "auto_grown_20250919055754487_inp_hr_supervision_mask_v2.zarr",
+          "auto_grown_20250919055754487_inp_hr_validation_mask_v2.zarr"
+        ],
+        "train_candidates": 901,
+        "validation_candidates": 977,
+        "candidate_digest": "b34c85c2c1046642fc838fa9c97bf9f0cf6fa553a452bef3e71afabfc73230b4"
+      },
+      "cache": "rejected v1, restored v2",
+      "level5": {
+        "v1_supervision": 24805,
+        "v2_supervision": 43717,
+        "v2_validation": 12431,
+        "v2_validation_outside_supervision": 0,
+        "v1_inside_v2_validation": 4447,
+        "v2_train": 31286,
+        "v2_train_inside_v2_validation": 0,
+        "v1_ink_in_train": 7938,
+        "v2_ink_in_train": 7011,
+        "shape_yx": [
+          812,
+          664
+        ],
+        "probe_chunks": {
+          "legacy": [
+            158,
+            84
+          ],
+          "v2_train_only": [
+            165,
+            90
+          ]
+        }
+      },
+      "level0": {
+        "legacy": {
+          "v1_supervision": 16384,
+          "v2_supervision": 16384,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 16384,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            158,
+            84
+          ],
+          "nonzero_image_pixels": 16384
+        },
+        "v2_train_only": {
+          "v1_supervision": 0,
+          "v2_supervision": 16384,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 16384,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            165,
+            90
+          ],
+          "nonzero_image_pixels": 16384
+        }
+      }
+    },
+    "ink/1667/w013_20240304141531_2um": {
+      "control": "no v2, still rejected",
+      "default": "w013_20240304141531_2um_inklabels.zarr"
+    },
+    "ink/1667/w018_20240304144031_2um": {
+      "default": {
+        "assets": [
+          "w018_20240304144031_2um_inklabels.zarr",
+          "w018_20240304144031_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 5274,
+        "validation_candidates": 0,
+        "candidate_digest": "01f5171c0aa5df0ed8dfbcaee193dc5349acb75b418cf8df15bfa35cac411179"
+      },
+      "warning": "ink/1667/w018_20240304144031_2um: no validation mask selected, but found ['w018_20240304144031_validation_mask_v2.zarr']; label files must be named w018_20240304144031_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2": {
+        "assets": [
+          "w018_20240304144031_inklabels_v2.zarr",
+          "w018_20240304144031_supervision_mask_v2.zarr",
+          "w018_20240304144031_validation_mask_v2.zarr"
+        ],
+        "train_candidates": 5814,
+        "validation_candidates": 2011,
+        "candidate_digest": "c0c76206412155c214b8e0d2ff6634e647c58e097f1608ba3bc30994f1cd8887"
+      },
+      "cache": "rejected v1, restored v2",
+      "level5": {
+        "v1_supervision": 125426,
+        "v2_supervision": 245952,
+        "v2_validation": 30160,
+        "v2_validation_outside_supervision": 0,
+        "v1_inside_v2_validation": 15907,
+        "v2_train": 215792,
+        "v2_train_inside_v2_validation": 0,
+        "v1_ink_in_train": 44523,
+        "v2_ink_in_train": 48841,
+        "shape_yx": [
+          1333,
+          3074
+        ],
+        "probe_chunks": {
+          "legacy": [
+            167,
+            268
+          ],
+          "v2_train_only": [
+            211,
+            282
+          ]
+        }
+      },
+      "level0": {
+        "legacy": {
+          "v1_supervision": 7327,
+          "v2_supervision": 7327,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 7327,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            167,
+            268
+          ],
+          "nonzero_image_pixels": 16384
+        },
+        "v2_train_only": {
+          "v1_supervision": 0,
+          "v2_supervision": 16384,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 16384,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            211,
+            282
+          ],
+          "nonzero_image_pixels": 16384
+        }
+      }
+    },
+    "ink/1667/w023_20240304161941_2um": {
+      "default": {
+        "assets": [
+          "w023_20240304161941_2um_inklabels.zarr",
+          "w023_20240304161941_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 908,
+        "validation_candidates": 0,
+        "candidate_digest": "4d52562f2a3c767e9a2a730aaf37ccfe482d322a73520ac0ff25ccb46c9b799b"
+      },
+      "warning": "ink/1667/w023_20240304161941_2um: no validation mask selected, but found ['w023_20240304161941_validation_mask_v2.zarr']; label files must be named w023_20240304161941_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2": {
+        "assets": [
+          "w023_20240304161941_inklabels_v2.zarr",
+          "w023_20240304161941_supervision_mask_v2.zarr",
+          "w023_20240304161941_validation_mask_v2.zarr"
+        ],
+        "train_candidates": 2289,
+        "validation_candidates": 622,
+        "candidate_digest": "5aeac22e31b2668a7b2d3a440cd10c1d87168157a2bd1ad1ee0027708e7f6f4c"
+      },
+      "cache": "rejected v1, restored v2",
+      "level5": {
+        "v1_supervision": 19989,
+        "v2_supervision": 93276,
+        "v2_validation": 9202,
+        "v2_validation_outside_supervision": 0,
+        "v1_inside_v2_validation": 0,
+        "v2_train": 84074,
+        "v2_train_inside_v2_validation": 0,
+        "v1_ink_in_train": 7687,
+        "v2_ink_in_train": 19953,
+        "shape_yx": [
+          1312,
+          3207
+        ],
+        "probe_chunks": {
+          "legacy": [
+            169,
+            409
+          ],
+          "v2_train_only": [
+            213,
+            358
+          ]
+        }
+      },
+      "level0": {
+        "legacy": {
+          "v1_supervision": 9437,
+          "v2_supervision": 0,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 0,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            169,
+            409
+          ],
+          "nonzero_image_pixels": 16384
+        },
+        "v2_train_only": {
+          "v1_supervision": 0,
+          "v2_supervision": 11928,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 11928,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            213,
+            358
+          ],
+          "nonzero_image_pixels": 16384
+        }
+      }
+    },
+    "ink/1667/w028_20251208130119156_2um": {
+      "default": {
+        "assets": [
+          "w028_20251208130119156_2um_inklabels.zarr",
+          "w028_20251208130119156_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 190,
+        "validation_candidates": 0,
+        "candidate_digest": "e04b7ec3e17dbfeac78dd9e9a4f7a08ed0cbcbcbbf485e824c700d3d03b16a94"
+      },
+      "warning": "ink/1667/w028_20251208130119156_2um: no validation mask selected, but found ['w028_20251208130119156_validation_mask_v2.zarr']; label files must be named w028_20251208130119156_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2": {
+        "assets": [
+          "w028_20251208130119156_inklabels_v2.zarr",
+          "w028_20251208130119156_supervision_mask_v2.zarr",
+          "w028_20251208130119156_validation_mask_v2.zarr"
+        ],
+        "train_candidates": 412,
+        "validation_candidates": 431,
+        "candidate_digest": "14d63458bfd1a551182064c9d6932819b342c08b88cae674e893855725dd3301"
+      },
+      "cache": "rejected v1, restored v2",
+      "level5": {
+        "v1_supervision": 3768,
+        "v2_supervision": 19485,
+        "v2_validation": 6305,
+        "v2_validation_outside_supervision": 0,
+        "v1_inside_v2_validation": 0,
+        "v2_train": 13180,
+        "v2_train_inside_v2_validation": 0,
+        "v1_ink_in_train": 1581,
+        "v2_ink_in_train": 3565,
+        "shape_yx": [
+          1183,
+          956
+        ],
+        "probe_chunks": {
+          "legacy": [
+            84,
+            178
+          ],
+          "v2_train_only": [
+            133,
+            60
+          ]
+        }
+      },
+      "level0": {
+        "legacy": {
+          "v1_supervision": 16384,
+          "v2_supervision": 16384,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 16384,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 16384,
+          "v2_ink_in_train": 16384,
+          "chunk_yx": [
+            84,
+            178
+          ],
+          "nonzero_image_pixels": 16384
+        },
+        "v2_train_only": {
+          "v1_supervision": 0,
+          "v2_supervision": 16384,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 16384,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 1759,
+          "chunk_yx": [
+            133,
+            60
+          ],
+          "nonzero_image_pixels": 16384
+        }
+      }
+    },
+    "ink/1667/w029_20251212185248662_2um": {
+      "default": {
+        "assets": [
+          "w029_20251212185248662_2um_inklabels.zarr",
+          "w029_20251212185248662_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 80,
+        "validation_candidates": 0,
+        "candidate_digest": "9251d6f9525e7851a3ee3a80ab61e66906835c7eb9cd374f028e1b9c6ad95224"
+      },
+      "warning": "ink/1667/w029_20251212185248662_2um: no validation mask selected, but found ['w029_20251212185248662_validation_mask_v2.zarr']; label files must be named w029_20251212185248662_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2": {
+        "assets": [
+          "w029_20251212185248662_inklabels_v2.zarr",
+          "w029_20251212185248662_supervision_mask_v2.zarr",
+          "w029_20251212185248662_validation_mask_v2.zarr"
+        ],
+        "train_candidates": 643,
+        "validation_candidates": 448,
+        "candidate_digest": "7704dc7bea6649605cbfd43b43ca97f42210210f7179c8150f4b88c14d4d7c49"
+      },
+      "cache": "rejected v1, restored v2",
+      "level5": {
+        "v1_supervision": 1446,
+        "v2_supervision": 24804,
+        "v2_validation": 5962,
+        "v2_validation_outside_supervision": 0,
+        "v1_inside_v2_validation": 1446,
+        "v2_train": 18842,
+        "v2_train_inside_v2_validation": 0,
+        "v1_ink_in_train": 642,
+        "v2_ink_in_train": 5475,
+        "shape_yx": [
+          1198,
+          989
+        ],
+        "probe_chunks": {
+          "legacy": [
+            107,
+            222
+          ],
+          "v2_train_only": [
+            145,
+            156
+          ]
+        }
+      },
+      "level0": {
+        "legacy": {
+          "v1_supervision": 16384,
+          "v2_supervision": 16384,
+          "v2_validation": 16384,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 16384,
+          "v2_train": 0,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 16384,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            107,
+            222
+          ],
+          "nonzero_image_pixels": 16384
+        },
+        "v2_train_only": {
+          "v1_supervision": 0,
+          "v2_supervision": 16384,
+          "v2_validation": 3863,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 12521,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            145,
+            156
+          ],
+          "nonzero_image_pixels": 16384
+        }
+      }
+    },
+    "ink/1667/w031_2025122323_2um": {
+      "default": {
+        "assets": [
+          "w031_2025122323_2um_inklabels.zarr",
+          "w031_2025122323_2um_supervision_mask.zarr",
+          null
+        ],
+        "train_candidates": 989,
+        "validation_candidates": 0,
+        "candidate_digest": "49a8946a925512e51852e1b0a4933d6ebce98af6db939ef29b2e51371dfc0068"
+      },
+      "warning": "ink/1667/w031_2025122323_2um: no validation mask selected, but found ['w031_2025122323_validation_mask_v2.zarr']; label files must be named w031_2025122323_2um_<kind>[_vN].zarr (and match label_version if set). This segment has no validation.",
+      "requested_v2": {
+        "assets": [
+          "w031_2025122323_inklabels_v2.zarr",
+          "w031_2025122323_supervision_mask_v2.zarr",
+          "w031_2025122323_validation_mask_v2.zarr"
+        ],
+        "train_candidates": 1154,
+        "validation_candidates": 628,
+        "candidate_digest": "3f32d4f0b180691d39d0029283b116bfd75ff49dbb40f4b3bdbf6ae521fc0c4e"
+      },
+      "cache": "rejected v1, restored v2",
+      "level5": {
+        "v1_supervision": 21834,
+        "v2_supervision": 50056,
+        "v2_validation": 9129,
+        "v2_validation_outside_supervision": 0,
+        "v1_inside_v2_validation": 2906,
+        "v2_train": 40927,
+        "v2_train_inside_v2_validation": 0,
+        "v1_ink_in_train": 7878,
+        "v2_ink_in_train": 9670,
+        "shape_yx": [
+          1220,
+          991
+        ],
+        "probe_chunks": {
+          "legacy": [
+            196,
+            113
+          ],
+          "v2_train_only": [
+            189,
+            87
+          ]
+        }
+      },
+      "level0": {
+        "legacy": {
+          "v1_supervision": 16384,
+          "v2_supervision": 16384,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 16384,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 10358,
+          "v2_ink_in_train": 12311,
+          "chunk_yx": [
+            196,
+            113
+          ],
+          "nonzero_image_pixels": 16381
+        },
+        "v2_train_only": {
+          "v1_supervision": 0,
+          "v2_supervision": 4563,
+          "v2_validation": 0,
+          "v2_validation_outside_supervision": 0,
+          "v1_inside_v2_validation": 0,
+          "v2_train": 4563,
+          "v2_train_inside_v2_validation": 0,
+          "v1_ink_in_train": 0,
+          "v2_ink_in_train": 0,
+          "chunk_yx": [
+            189,
+            87
+          ],
+          "nonzero_image_pixels": 16384
+        }
+      }
+    }
+  }
+}

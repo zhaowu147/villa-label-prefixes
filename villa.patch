@@ -1,0 +1,127 @@
+diff --git a/vesuvius/docs/ink_detection.md b/vesuvius/docs/ink_detection.md
+--- a/vesuvius/docs/ink_detection.md
++++ b/vesuvius/docs/ink_detection.md
+@@ -64,6 +64,30 @@
+ assets use `_v<N>` before the extension. Without `label_version`, each label
+ kind independently selects its greatest numeric version. With an explicit
+ `label_version`, ink and supervision assets must both exist at that version.
++
++If the label prefix differs from the directory name, set `label_prefixes`
++on that dataset. For example, the public PHerc1667 w029 folder includes
++`_2um` in the image name but omits it from its three v2 label names.
++Use this fragment to select the v2 split explicitly:
++
++```json
++{
++  "label_version": "v2",
++  "datasets": [{
++    "segments_path": "/data/ink/1667",
++    "volume_scale": 0,
++    "segments": ["w029_20251212185248662_2um"],
++    "label_prefixes": {
++      "w029_20251212185248662_2um": "w029_20251212185248662"
++    }
++  }]
++}
++```
++
++The prefix applies to ink, supervision and validation together. Only files
++in that segment directory are matched. Verify that the labels share the
++image frame before use. This setting does not register or resample images.
++Omit the map to keep the original directory-name convention.
+ 
+ ## Volume paths and disk cache
+ 
+@@ -296,6 +320,7 @@
+ | `segments_path` | Required directory containing segment directories. |
+ | `volume_scale` | Required Zarr level for the dataset. |
+ | `segments` or `segment_names` | Optional segment allowlist. |
++| `label_prefixes` | Optional map from each selected segment name to its exact label basename before `_inklabels`, `_supervision_mask` or `_validation_mask`. A nonempty map must cover all selected segments. |
+ | `surface_volume_paths` | Per-segment flat volume paths; keys may be relative segment paths or names. |
+ | `surface_volume_path` | One flat volume path, only with exactly one allowlisted segment. |
+ | `volume_path` | Required native scroll-volume path for `full_3d*` modes. |
+diff --git a/vesuvius/src/vesuvius/ink_detection/config.py b/vesuvius/src/vesuvius/ink_detection/config.py
+--- a/vesuvius/src/vesuvius/ink_detection/config.py
++++ b/vesuvius/src/vesuvius/ink_detection/config.py
+@@ -549,6 +549,7 @@
+         default_factory=_FrozenMapping
+     )
+     split: DatasetSplit = "train"
++    label_prefixes: Mapping[str, str] = field(default_factory=_FrozenMapping)
+ 
+     @classmethod
+     def from_mapping(cls, value: Any, *, index: int) -> "DatasetSource":
+@@ -561,6 +562,19 @@
+         paths = value.get("surface_volume_paths") or {}
+         if not isinstance(paths, Mapping):
+             raise TypeError(f"datasets[{index}].surface_volume_paths must be an object")
++        prefixes = value.get("label_prefixes", {})
++        if not isinstance(prefixes, Mapping):
++            raise TypeError(f"datasets[{index}].label_prefixes must be an object")
++        for key, prefix in prefixes.items():
++            if (
++                not isinstance(prefix, str)
++                or not prefix.strip()
++                or "/" in prefix
++                or "\\" in prefix
++            ):
++                raise ValueError(
++                    f"datasets[{index}].label_prefixes[{key!r}] must be a basename"
++                )
+         return cls(
+             segments_path=Path(str(value["segments_path"])),
+             volume_scale=int(value["volume_scale"]),
+@@ -589,6 +603,7 @@
+                 name=f"datasets[{index}].sampling_representation_keys",
+             ),
+             split=_dataset_split(value.get("split", "train"), index=index),
++            label_prefixes=_FrozenMapping(dict(prefixes)),
+         )
+ 
+ 
+diff --git a/vesuvius/src/vesuvius/ink_detection/data/segment.py b/vesuvius/src/vesuvius/ink_detection/data/segment.py
+--- a/vesuvius/src/vesuvius/ink_detection/data/segment.py
++++ b/vesuvius/src/vesuvius/ink_detection/data/segment.py
+@@ -49,6 +49,16 @@
+     return None
+ 
+ 
++def _label_prefix(segment: Segment) -> str:
++    """A nonempty override map must cover every selected segment."""
++    prefixes = segment.source.label_prefixes
++    if not prefixes:
++        return segment.segment_name
++    if segment.segment_name not in prefixes:
++        raise KeyError(f"label_prefixes has no entry for {segment.segment_name!r}")
++    return prefixes[segment.segment_name]
++
++
+ def _warn_if_validation_unused(
+     segment: Segment, selected: Path | None, extension: str
+ ) -> None:
+@@ -65,7 +75,7 @@
+         warnings.warn(
+             f"{segment.segment_dir}: no validation mask selected, but found "
+             f"{unused}; label files must be named "
+-            f"{segment.segment_name}_<kind>[_vN]{extension} "
++            f"{_label_prefix(segment)}_<kind>[_vN]{extension} "
+             f"(and match label_version if set). This segment has no validation.",
+             stacklevel=3,
+         )
+@@ -77,6 +87,7 @@
+     """Resolve independently greatest versions, or one matching explicit version."""
+     normalized_extension = str(extension).lower()
+     requested = segment.data_config.label_version
++    prefix = _label_prefix(segment)
+     candidates_by_version: dict[int, dict[str, Path]] = {}
+     candidates_by_kind: dict[str, dict[int, Path]] = {
+         "inklabels": {},
+@@ -87,7 +98,7 @@
+         parsed = parse_label_asset_path(path)
+         if parsed is None:
+             continue
+-        if parsed["prefix"] != segment.segment_name:
++        if parsed["prefix"] != prefix:
+             continue
+         if str(parsed["extension"]).lower() != normalized_extension:
+             continue
